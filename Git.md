@@ -11,8 +11,8 @@ To  create [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching
 
 ***
 
-`my-own_branch123` - name of your branch
-`main` - from which branch you want to create a branch
+`my-own_branch123` - name of your branch;
+`main` - from which branch you want to create a branch;
 
 ### Commit and push
 To push your changes use:
@@ -25,17 +25,20 @@ To push your changes use:
 
 for publish branch -> `git push -u origin my-own_branch123`
 ### Preparation for merge
+Before creating a pull request, we strongly recommend using automatic code refactoring tools.
+
+[Read about it more](https://github.com/RealisNetwork/rust-lib/wiki/Code-Refactor).
 
 ### Pull Requests(PR)
 When you've finished pushing all the changes, it's time to create a pull request. **Regardless** of the amount of work done, a pull request **must** have been created. 
 
-1. For first you need add comment to PR, describe your changes
+1. For first you need add comment to PR, describe your changes.
 
-2. Request review from out teammates(Don't forget to notify your teammates)
+2. Request review from out teammates(Don't forget to notify your teammates).
 
-3. Assign yourself
+3. Assign yourself.
 
-4. Wait for approval
+4. Wait for approval.
 
 5. After resolving all conflicts, you could merge your branch.
 
