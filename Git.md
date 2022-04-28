@@ -25,6 +25,10 @@ To push your changes use:
 
 for publish branch -> `git push -u origin my-own_branch123`
 ### Preparation for merge
+For first build project `make build` or `SKIP_WASM_BUILD=1 cargo build --all --release --all-features`
+
+or build package `SKIP_WASM_BUILD=1 cargo build -p package_name --release --all-features`
+
 Before creating a pull request, we **strongly recommend** using automatic code refactoring tools.
 
 [Read about it more](https://github.com/RealisNetwork/rust-lib/wiki/Code-Refactor).
