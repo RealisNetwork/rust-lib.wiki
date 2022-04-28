@@ -25,7 +25,7 @@ To push your changes use:
 
 for publish branch -> `git push -u origin my-own_branch123`
 ### Preparation for merge
-Before creating a pull request, we strongly recommend using automatic code refactoring tools.
+Before creating a pull request, we **strongly recommend** using automatic code refactoring tools.
 
 [Read about it more](https://github.com/RealisNetwork/rust-lib/wiki/Code-Refactor).
 
