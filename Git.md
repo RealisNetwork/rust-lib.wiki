@@ -24,12 +24,18 @@ To push your changes use:
 `git push origin my-own_branch123` 
 
 for publish branch -> `git push -u origin my-own_branch123`
+### Preparation for merge
 
 ### Pull Requests(PR)
 When you've finished pushing all the changes, it's time to create a pull request. **Regardless** of the amount of work done, a pull request **must** have been created. 
 
 1. For first you need add comment to PR, describe your changes
 
-2. Request review from out teammates
+2. Request review from out teammates(Don't forget to notify your teammates)
 
 3. Assign yourself
+
+4. Wait for approval
+
+5. After resolving all conflicts, you could merge your branch.
+
