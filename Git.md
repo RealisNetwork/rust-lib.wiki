@@ -19,7 +19,7 @@ To push your changes use:
 
 `git add .`
 
-`git commit -m "Add existing file"`
+`git commit -m "short message"`
 
 `git push origin my-own_branch123` 
 
