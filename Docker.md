@@ -1,6 +1,6 @@
 # Docker
 
-For create containers with Nats and PostgresDB
+For compose docker containers with Nats and PostgresDB
 
 ***
 
