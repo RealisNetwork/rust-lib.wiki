@@ -63,6 +63,7 @@ Basic response structure:
   }
   ```
 
+## Services
 
 For now there are 4 main services:
 1. realis-wallet
