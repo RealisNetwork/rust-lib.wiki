@@ -21,8 +21,8 @@ services:
     restart: unless-stopped
     environment:
       POSTGRES_PASSWORD: postgres # username: postgres
-      POSTGRES_DB: blockchain_wallets
-    ports:
+      POSTGRES_DB: blockchain_wallets # name of service db
+    ports: 
       - 5432:5432
 ```
 
