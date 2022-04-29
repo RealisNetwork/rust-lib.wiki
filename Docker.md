@@ -4,7 +4,7 @@ For create containers with Nats and PostgresDB
 
 ***
 
-**docker-compose.yaml**
+**path/to/project/docker-compose.yaml**
 ```
 version: "2.2"
 
@@ -23,3 +23,6 @@ services:
       POSTGRES_DB: blockchain_wallets
     ports:
       - 5432:5432```
+
+Run in path/to/project
+`docker-compose up`
