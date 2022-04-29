@@ -4,7 +4,7 @@ For create containers with Nats and PostgresDB
 
 ***
 
-**path/to/project/docker-compose.yaml**
+`path/to/project/docker-compose.yaml`
 
 ```
 version: "2.2"
