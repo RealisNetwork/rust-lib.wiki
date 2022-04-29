@@ -2,7 +2,11 @@
 
 For create containers with Nats and PostgresDB
 
-```version: "2.2"
+***
+
+**docker-compose.yaml**
+```
+version: "2.2"
 
 services:
   nats:
