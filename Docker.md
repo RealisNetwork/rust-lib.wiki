@@ -1,1 +1,21 @@
 # Docker
+
+For create containers with Nats and PostgresDB
+
+`version: "2.2"
+
+services:
+  nats:
+    image: nats-streaming
+    ports:
+      - "4222:4222"
+    command: '--max_channels=2000'
+  
+  db:
+    image: postgres:latest
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: postgres # username: postgres
+      POSTGRES_DB: blockchain_wallets
+    ports:
+      - 5431:5432`
