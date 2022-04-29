@@ -27,5 +27,5 @@ services:
 ```
 
 ***
-Run in path/to/project
+Run in `path/to/project`
 `docker-compose up`
