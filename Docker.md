@@ -22,4 +22,4 @@ services:
       POSTGRES_PASSWORD: postgres # username: postgres
       POSTGRES_DB: blockchain_wallets
     ports:
-      - 5431:5432```
+      - 5432:5432```
